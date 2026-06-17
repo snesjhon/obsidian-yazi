@@ -1,0 +1,17 @@
+.yazi-modal .modal-content {
+  padding: 0;
+  overflow: hidden;
+}
+.yazi-modal {
+  width: 80vw;
+  max-width: 1200px;
+  height: 80vh;
+  max-height: 800px;
+}
+.yazi-terminal-container {
+  width: 100%;
+  height: 100%;
+  background: var(--background-primary);
+}
+.xterm { height: 100%; }
+.xterm-viewport { overflow-y: hidden !important; }

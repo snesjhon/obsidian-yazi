@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-yazi",
+  "name": "Yazi",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Open yazi file manager in a modal and navigate to any file.",
+  "author": "snesjhon",
+  "authorUrl": "https://snesjhon.world",
+  "isDesktopOnly": true
+}
